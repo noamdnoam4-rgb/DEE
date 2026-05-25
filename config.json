@@ -1,0 +1,31 @@
+{
+    "TOKEN": "TOKEN DU BOT",
+    "CLIENT_ID": "ID DU BOT",
+    "GUILD_ID": "ID DU SERVEUR",
+    "messages": {
+        "COOLDOWN_MESSAGE": "*Vous devez encore attendre `<duration>` !*",
+        "OWNER_ONLY_MESSAGE": "*Seul les propriétaires peuvent utiliser cette commande !*"
+    },
+    
+    "footer": {
+        "logo": "LIEN IMAGE DU BOT",
+        "server": "TITRE DU BOT",
+        "icon_url": "LIEN IMAGE DU BOT",
+        "text": "TITRE DU BOT"
+    },
+
+    "config": {
+        "RoleMember": "ID ROLE MEMBRE",
+        "RoleVIP": "ID ROLE VIP",
+        "ChannelVIP": "ID CHANNEL VIP",
+        "ChannelTotalMember": "ID CHANNEL TOTAL MEMBRE",
+        "ChannelWelcome": "ID CHANNEL BIENVENUE",
+        "CategorieVisibility": "ID CATEGORIE VISIBILITE"
+    },
+
+    "emoji": {
+        "wave": "<a:wave:1406696995648962692>",
+        "no": "<a:no:1417853623093956650>",
+        "yes": "<a:yes:1417854940923035710>"
+    }
+}

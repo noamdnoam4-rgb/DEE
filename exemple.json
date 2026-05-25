@@ -1,0 +1,10 @@
+{
+    "TitreEmbedPanel": "Titre ticket",
+    "DescriptionEmbedPanel": "Description ticket",
+    "TicketNumero": 0,
+    "PanelChannelID": "",
+    "PanelMessageID": "",
+    "RoleStaff": {},
+    "CategoryChannel": "",
+    "TicketChannel": {}
+  }
